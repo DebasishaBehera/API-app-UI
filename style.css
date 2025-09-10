@@ -1,0 +1,109 @@
+body {
+    font-family: 'Poppins', sans-serif !important;
+}
+
+/* nav style */
+.logo img {
+    height: 2rem;
+    margin-left: 3rem;
+    position: absolute;
+    top: 3rem;
+}
+.nav-container {
+    margin-left: 20px !important;
+}
+.nav-item a {
+    color: white;
+    margin-left: 1rem;
+}
+.signup a {
+    background-color: white;
+    color: black;
+    font-weight: 500;
+    padding: 0.5rem 1rem;
+    border-radius: 1rem;
+}
+.signup a:hover {
+    background-color: black;
+    color: white;
+    transition: 0.3s;
+}
+.search {
+    color: white;
+    font-size: 1.2rem;
+    margin-left: 1rem;
+    margin-top: 7px;
+}
+.navc {
+    margin-bottom: 15rem;
+}
+
+.img-here img {
+    height: 22rem;
+    width: 22rem;
+    border-radius: 2rem;
+    position: absolute;
+    top: 6rem;
+    right: 2rem;
+}
+
+.description {
+    margin-bottom: 0px;
+    position: absolute;
+    top: 10rem;
+    left: 2rem;
+    line-height: 0rem;
+}
+.description h4 {
+    color: white;
+    font-size: 1.4rem;
+    width: 30rem;
+    font-weight: 600;
+    line-height: 1.6rem
+    
+}
+
+.description p {
+    color: white;
+    font-size: 1rem;
+    width: 30rem;
+    font-weight: 400;
+    line-height: 1.8rem
+}
+
+.nav2 a {
+    color: black !important;
+    display: inline-block;
+    margin-top: 1.5rem;
+    margin-left: 2rem;
+}
+h2 {
+    font-weight: 600 !important;
+    margin-left: 2rem ;
+    margin-top: 0.5rem !important;
+}
+
+
+.cards {
+    display: flex;
+    column-gap: 0.1rem;
+    margin-top: 2rem;
+    margin-bottom: 50rem;
+    margin-left: 2rem;
+}
+
+.card {
+    border: none;
+    border-radius: 1rem;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    transition: transform 0.3s;
+    margin-bottom: 2rem;
+    margin-right: 1.5rem;
+    padding-bottom: 1rem;
+
+}
+
+.title {
+    font-weight: 600 !important;
+    margin-top: 0.5rem !important;
+}
